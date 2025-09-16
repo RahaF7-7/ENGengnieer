@@ -1,0 +1,608 @@
+.hero-single-product {
+    @include bg-cover(url('../../assets/images/photo_2025-09-03_11-24-53.jpg'));
+
+    .hero-single {
+        height: 20rem;
+        position: relative;
+
+        .hero-info-single {
+            @include flexbox(center, center, column);
+            color: $titlescolor;
+            position: relative;
+            z-index: 1000;
+
+            h1 {
+                font-size: 2rem;
+                text-align: center;
+                margin-top: 30px;
+                color: $secondary;
+                margin-top: 10rem;
+            }
+        }
+    }
+
+}
+
+
+
+.page-content {
+    padding: 3rem 0px;
+    background-color: $maincolor;
+    padding-bottom: 7rem;
+
+    .inner-content {
+
+        @include media-up(md) {
+            @include flexbox(start, start, row);
+            gap: 1em;
+        }
+
+
+
+        .right-page {
+            @include media-up(md) {
+                width: 70%;
+
+            }
+
+            // background-color: $background;
+            border: 1px solid $secondary;
+            border-radius: 10px;
+            padding: 1em;
+            border-radius: 15px;
+            overflow: hidden;
+            margin-bottom: 1.5rem;
+            background-color: $background;
+
+            .right-img {
+                @include flexbox();
+                // height: 30rem;
+                overflow: hidden;
+                border-radius: 15px;
+                border: 1px solid $secondary;
+
+
+                img {
+
+                    width: 80%;
+                    object-fit: cover;
+                }
+            }
+
+            h2 {
+                font-size: 1.5em;
+                margin-top: 1rem;
+                font-weight: bold;
+            }
+
+
+            .props-info-right {
+                border-radius: 15px;
+                border: 1px solid $secondary;
+                padding: 1em;
+                background-color: $background;
+
+                .props {
+                    // background-color: $secondary;
+                    // padding: 1rem;
+                    border-radius: 15px;
+                    color: white;
+
+                    @include media-up(md) {
+                        @include flexbox(start, start, row);
+
+                    }
+
+                    // div:first-child {
+                    //     border-right: 2px solid $gray-color;
+                    // }
+
+                    div {
+
+                        @include media-up(md) {
+                            width: 50%;
+                            // max-width: 50%;
+                            // padding-left: 1rem;
+                        }
+
+                        ul {
+                            li {
+                                margin-bottom: 0.5rem;
+                                position: relative;
+                                background-color: $gray-color;
+                                padding: 1rem;
+                                border-radius: 15px;
+                                transition: 0.3s;
+                                color: $textcolor;
+                                transition: 0.3s;
+
+                                // &:hover {
+                                //     border-bottom: 2px solid $secondary;
+                                // }
+
+                                &::after {
+                                    position: absolute;
+                                    content: ":";
+                                    right: 50%;
+                                    font-size: 1.5em;
+
+                                }
+
+                                span {
+                                    position: absolute;
+                                    right: 15%;
+                                    color: $iconcolor;
+                                }
+                            }
+                        }
+
+                    }
+                }
+
+            }
+
+            .extra-props {
+                .extra-props-info {
+                    border-radius: 15px;
+                    border: 1px solid $secondary;
+                    padding: 1em;
+                    margin-top: 10px;
+
+                    .extra-props {
+                        padding: 1rem;
+                        border-radius: 15px;
+                        color: $titlescolor ;
+                        display: grid;
+                        grid-template-columns: repeat(auto-fit, minmax(150px, 1fr));
+                        gap: 1rem;
+
+                        @include media-up(md) {
+                            // @include flexbox();
+
+                        }
+
+                        .box {
+                            max-width: 100%;
+                            background: linear-gradient(145deg, $secondary, $maincolor);
+                            border-radius: 15px;
+                            padding: 1rem;
+                            box-shadow: 4px 4px 8px #424242, -4px -4px 8px #ffffff;
+                        }
+
+                        i {
+                            padding: 1rem;
+                            background-color: $CTA;
+                            border-radius: 50%;
+                            color: $iconcolor;
+                        }
+
+                        h4 {
+                            font-size: 1.5em;
+                            margin-top: 1rem;
+                            color: white;
+                        }
+
+                        span {
+                            font-size: 0.9em;
+                            margin-top: 1rem;
+                            color: $gray-color;
+                        }
+
+                    }
+                }
+            }
+
+
+            .plan-info {
+
+                .plan {
+                    border-radius: 15px;
+                    border: 1px solid $secondary;
+                    padding: 1em;
+                    margin-top: 10px;
+
+                    .plan-slider {
+
+                        margin-top: 10px;
+
+                        .swiper-slide {
+                            width: 100%;
+                            max-width: 100%;
+                            // height: 25em;
+                            @include flexbox ();
+
+                            @include media-up(md) {
+                                // height: 35em;
+                            }
+
+                            img {
+                                width: 60%;
+                                height: auto;
+                                object-fit: cover;
+                                border-radius: 15px;
+                            }
+
+                        }
+                    }
+                }
+
+
+            }
+
+            .inner-props {
+                .inner-boxs {
+                    border-radius: 15px;
+                    border: 1px solid $secondary;
+                    padding: 1em;
+                    margin-top: 10px;
+                    padding: 1rem;
+                    border-radius: 15px;
+                    color: $textcolor ;
+                    background-color: $background;
+                    display: grid;
+                    grid-template-columns: repeat(auto-fit, minmax(150px, 1fr));
+                    gap: 1rem;
+
+                    .box {
+                        ul {
+                            li {
+                                margin-bottom: 1em;
+                                position: relative;
+                                padding: 0.5em;
+                                background-color: $background;
+                                color: $secondary;
+                                border-radius: 15px;
+                                border-bottom: 1px solid $secondary;
+                                cursor: pointer;
+                                transition: 0.3s;
+
+                                &::before {
+                                    content: "\e53e";
+                                    background-color: $secondary;
+                                    color: $CTA;
+                                    width: 1.5em;
+                                    height: 1.5em;
+                                    position: absolute;
+                                    border-radius: 50%;
+                                    top: 50%;
+                                    transform: translateY(-50%);
+                                    left: -35px;
+                                    font-family: "Font Awesome 5 Free";
+                                    font-weight: bold;
+                                    @include flexbox();
+                                }
+
+                                // &:hover {
+                                //     background-color: $secondary-hover;
+                                //     color: white;
+                                // }
+                            }
+                        }
+
+                    }
+                }
+            }
+
+            .maps {
+                .map {
+                    iframe {
+                        width: 100%;
+                        height: 315 px;
+                        border-radius: 15px;
+                    }
+                }
+            }
+
+            .images-video {
+                .video {
+                    overflow: hidden;
+                    width: 100%;
+
+                    iframe {
+                        width: 100%;
+                        height: 315 px;
+                        border-radius: 15px;
+                    }
+                }
+            }
+
+            .comments {
+                border-radius: 15px;
+                border: 1px solid $secondary;
+                padding: 1em;
+                margin-top: 10px;
+                border-radius: 15px;
+                background-color: $background;
+
+                form {
+                    width: 100%;
+                    padding: 1rem;
+                    border-radius: 15px;
+                    color: $textcolor ;
+                    background-color: $background;
+
+                    .inputs {
+                        display: grid;
+                        grid-template-columns: repeat(auto-fit, minmax(150px, 1fr));
+                        gap: 0.5em;
+
+                        div {
+                            width: 100%;
+
+                            input {
+                                background-color: $background;
+                                height: 35px;
+                                border-radius: 15px;
+                                border: none;
+                                border-bottom: 2px solid #9b9a9a;
+                                // border-top: 2px solid #9b9a9a;
+                                width: 100%;
+                                margin-bottom: 1em;
+                                padding: 1em;
+
+                                &:focus {
+                                    outline: none;
+                                    border-bottom: 3px solid #757474;
+                                }
+                            }
+                        }
+                    }
+
+                    .text-btn {
+                        textarea {
+                            border-radius: 15px;
+                            color: $textcolor ;
+                            width: 100%;
+                            height: 150px;
+                            border: 2px solid #9b9a9a;
+
+                            &:focus {
+                                outline: none;
+                                border: 3px solid #757474;
+                            }
+
+
+                        }
+
+                        button {
+                            width: 100%;
+                            border-radius: 15px;
+                            color: $secondary;
+                            font-size: 1.5rem;
+                        }
+                    }
+
+                }
+            }
+        }
+
+        .left-page {
+            @include media-up(md) {
+                width: 30%;
+            }
+
+            border: 1px solid $secondary;
+            border-radius: 10px;
+            padding: 1em;
+            background-color: $background;
+
+            // background-color: $secondary;
+            // color: white;
+            .saerch-section {
+
+                .search {
+                    @include flexbox(start, start, column);
+                    width: 100%;
+
+                    form {
+                        width: 100%;
+
+                        input {
+                            border-radius: 15px;
+                            border: none;
+                            border-bottom: 2px solid $secondary;
+                            background-color: $background;
+                            padding: 10px;
+                            width: 100%;
+
+
+                            &:focus {
+                                outline: none;
+                                border-bottom: 3px solid #727272;
+                            }
+                        }
+                    }
+
+                }
+            }
+
+            .profile-section {
+                padding: 20px;
+                border: 1px solid $secondary;
+                border-radius: 10px;
+                margin-top: 30px;
+
+                .profile {
+                    @include flexbox(center, center, column);
+
+                    img {
+                        width: 50%;
+                        border-radius: 50%;
+                    }
+
+                    h3 {
+                        font-size: 1.5rem;
+                        font-weight: bold;
+                        margin-top: 15px;
+                    }
+
+                    .icons {
+                        @include flexbox();
+                        gap: 10px;
+
+                        i {
+                            font-size: 22px;
+                            color: $iconcolor;
+                            background-color: $maincolor;
+                            padding: 10px;
+                            border-radius: 50%;
+                        }
+                    }
+                }
+            }
+
+            .message {
+                padding: 1.5rem;
+                border: 1px solid $secondary;
+                border-radius: 10px;
+                margin-top: 30px;
+                @include flexbox(center, center, column);
+
+                form {
+                    @include flexbox(center, center, column);
+                    gap: 10px;
+                    width: 100%;
+
+                    input {
+                        border-radius: 15px;
+                        border: none;
+                        border-bottom: 2px solid $secondary;
+                        background-color: $background;
+                        padding: 1rem;
+                        width: 100%;
+
+                        &:focus {
+                            outline: none;
+                            border-bottom: 3px solid #727272;
+                        }
+                    }
+
+                    textarea {
+                        width: 100%;
+                        height: 200px;
+                        border-radius: 15px;
+                        border: none;
+                        border: 2px solid $secondary;
+                        background-color: $background;
+
+                        &:focus {
+                            outline: none;
+                            border: 3px solid $secondary;
+                        }
+                    }
+
+
+
+                }
+
+                button {
+                    width: 100%;
+                    margin-top: 10px;
+                    color: $secondary;
+                    border-radius: 15px;
+                }
+            }
+
+            .catgory {
+                padding: 1.5rem;
+                border: 1px solid $secondary;
+                border-radius: 10px;
+                margin-top: 30px;
+                background-color: $gray-color;
+
+                ul {
+                    a {
+                        cursor: pointer;
+
+
+                        ol {
+                            margin-top: 1rem;
+                            border-bottom: 2px solid $secondary;
+                            border-radius: 15px;
+                            color: $textcolor;
+                            transition: 0.3s;
+                            padding: 0.5rem;
+
+                            &:hover {
+                                color: darken($secondary, 10%);
+                            }
+
+                            i {
+                                font-size: 22px;
+                                color: $iconcolor;
+                                background-color: $maincolor;
+                                padding: 10px;
+                                border-radius: 50%;
+                                margin-right: 1rem;
+                            }
+                        }
+                    }
+
+                }
+            }
+
+
+            .populars {
+                border: 1px solid $secondary;
+                background-color: $background;
+                padding: 1.5rem;
+                border-radius: 15px;
+                margin-top: 20px;
+
+                h4 {
+                    margin-top: 20px;
+                    font-weight: bold;
+                }
+
+                a {
+                    .popular {
+
+                        margin-top: 30px;
+                        @include flexbox(center, space-between, row);
+                        border-bottom: 2px solid $secondary;
+                        border-top: 2px solid $secondary;
+                        border-radius: 15px;
+                        transition: 0.3s;
+                        overflow: hidden;
+
+
+                        cursor: pointer;
+
+                        .image {
+                            width: 70%;
+                            // height:80%;
+
+                            img {
+                                border-radius: 10px;
+                                width: 90%;
+                                height: 90px;
+                                object-fit: cover;
+                            }
+
+                        }
+
+                        .info {
+                            p {
+                                font-size: 1rem;
+                            }
+
+                            .date {
+
+                                i,
+                                span {
+                                    font-size: 0.8rem;
+                                    font-weight: bold;
+                                    color: $text2color;
+                                }
+                            }
+                        }
+
+                    }
+                }
+
+            }
+
+
+        }
+    }
+}

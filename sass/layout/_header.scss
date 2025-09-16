@@ -1,0 +1,95 @@
+header {
+    // background-color: $maincolor;
+    height: 60px;
+    @include flexbox(center, center, row);
+    position: relative;
+    width: 100%;
+    position: fixed;
+    top: 0;
+    padding-bottom: 0.2rem;
+    z-index: 1000000;
+    background-color: rgba(0, 0, 0, 0.164);
+    border-bottom: 2px solid $secondary;
+
+
+    nav {
+        @include flexbox(space-between, center, row);
+        @include container;
+        position: relative;
+        transition: 0.5s;
+        // background-color: rgba(0, 0, 0, 0.164);
+
+
+        ul {
+            list-style: none;
+            // background-color: #ffffff67;
+            border-radius: 15px;
+            padding: 0.9em;
+            margin-top: 0.9em;
+            width: 100%;
+
+
+            @include media-up(md) {
+                @include flexbox();
+                gap: 20px;
+            }
+
+            display: none;
+
+
+            li {
+                a {
+                    text-decoration: none;
+                    font-weight: 600;
+                    color: $titlescolor;
+                    font-size: 20px;
+
+
+                    &:hover {
+                        color: $maincolor;
+                        border-bottom: 1px solid $maincolor;
+
+                    }
+                }
+            }
+        }
+
+        .icons {
+            display: none;
+
+            @include media-up(md) {
+                display: flex;
+            }
+
+            gap: 15px;
+
+            a {
+
+                i {
+                    font-size: 1.3rem;
+                    color: $CTA;
+                    background-color: $secondary;
+                    padding: 0.1rem;
+                    border-radius: 7px;
+
+                    &:hover {
+                        color: $maincolor;
+                    }
+
+                }
+
+            }
+
+
+        }
+
+        .mobail-nav-icon {
+            display: flex;
+            cursor: pointer;
+
+            @include media-up(md) {
+                display: none;
+            }
+        }
+    }
+}

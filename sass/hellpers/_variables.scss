@@ -1,0 +1,29 @@
+$maincolor : #5AC8D8;
+$secondary : #1B3C59;
+$background : #ffffff;
+$textcolor : #333333;
+$text2color : #706a6a;
+$CTA : #FFD580;
+$iconcolor:#ad7411;
+$titlescolor: white;
+$gray-color: #ccc;
+$secondary-hover : #255075c2;
+
+
+
+$breakpoints: (
+    xs: 0,
+    sm: 576px,
+    md: 768px,
+    lg: 992px,
+    xl: 1200px,
+    xxl: 1400px
+);
+
+$container-widths : (
+    sm : 540px,
+    md : 720px,
+    lg : 960px,
+    xl : 1140px,
+    xxl : 1320px
+);

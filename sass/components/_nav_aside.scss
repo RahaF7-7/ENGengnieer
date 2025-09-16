@@ -1,0 +1,99 @@
+aside {
+    width: 250px;
+    background-color: $maincolor;
+    height: calc(100vh - 60px);
+    position: fixed;
+    margin-top: 5px;
+    border-top-right-radius: 10px;
+    left: -250px;
+    top: 60px;
+    transition: 0.3s;
+    z-index: 100000000;
+    border-left: 5px solid $secondary;
+
+    .mobail-aside {
+        padding: 20px;
+          width: 100%;
+
+        .aside-logo {
+            width: 130px;
+        }
+
+        ul {
+            list-style: none;
+            width: 100%;
+
+            li {
+                width: 100%;
+                padding: 10px;
+                border-bottom: 2px solid #ccc;
+                border-radius: 15px;
+
+                &:hover {
+                    background-color: $maincolor;
+                    cursor: pointer;
+                    border-radius: 5px;
+
+                    a {
+                        color: white;
+                    }
+                }
+
+                a {
+                    color: $textcolor;
+                      width: 100%;
+                }
+            }
+        }
+
+        form {
+            width: 100%;
+            margin-top: 20px;
+
+            input {
+                width: 100%;
+                height: 30px;
+                border: none;
+                padding-left: 15px;
+                border-bottom: 2px solid #ccc;
+                border-radius: 15px;
+                // padding-right: 20px;
+                background-color: $maincolor;
+
+                &:focus {
+                    outline: none;
+                    border-bottom: 3px solid #ccc;
+
+                }
+            }
+        }
+
+        .icons {
+            margin-top: 20px;
+            @include flexbox(start, center, row);
+            gap: 10px;
+
+            i {
+                font-size: 25px;
+                cursor: pointer;
+                color: $maincolor;
+                transition: 0.3s;
+
+                &:hover {
+                    color: black;
+                    scale: 1.2;
+                }
+            }
+        }
+
+        .cta {
+            @include flexbox(start, center, row);
+            gap: 20px;
+            margin-top: 10px;
+        }
+
+    }
+
+
+
+}

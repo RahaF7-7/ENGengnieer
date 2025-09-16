@@ -1,0 +1,41 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    background-color: #eee;
+    font-family: cairo;
+    border: 5px solid $secondary;
+    border-top: none;
+    border-bottom: none;
+
+}
+
+a {
+    text-decoration: none;
+}
+
+ul {
+    list-style: none;
+}
+
+.global-title {
+    font-size: 35px;
+    color: $secondary;
+    text-align: center;
+}
+
+.global-description {
+    text-align: center;
+    color: $titlescolor;
+    font-size: 20px;
+    width: 70%;
+    margin: auto;
+}
+
+img {
+    max-width: 100%;
+}
+

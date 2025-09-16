@@ -1,0 +1,70 @@
+%btn {
+    color: white;
+    border-radius: 5px;
+    padding: 5px 20px;
+    cursor: pointer;
+    font-family: cairo;
+    transition: 0.3s;
+}
+
+.btn-cta {
+    @extend %btn;
+    background-color: $maincolor;
+
+    &:hover {
+        background-color: darken($maincolor , 10%);
+    }
+}
+
+.btn-orang {
+      @extend %btn;
+    background-color: $CTA;
+    
+    &:hover {
+        background-color: darken($CTA , 10%);
+    }
+}
+
+.btn-sec {
+      @extend %btn;
+    background-color: $secondary;
+    
+    &:hover {
+        background-color: darken($secondary , 10%);
+    }
+}
+
+.button-edits {
+    width: 60%;
+    color: $secondary !important;
+    border-radius: 15px !important;
+    border: 2px solid $secondary;
+    font-size: 1em;
+    box-shadow: 4px 4px 5px #474747;
+    @include flexbox();
+    align-items: center;
+    gap: 1rem;
+    margin-bottom: 20px;
+
+    &:hover {
+        background-color: darken($CTA , 10%);
+    }
+
+}
+
+.button-edits-maincolor {
+      width: 60%;
+    color: $titlescolor !important;
+    border-radius: 15px !important;
+    border: 2px solid $secondary;
+    font-size: 1em;
+    box-shadow: 4px 4px 5px #474747;
+    @include flexbox();
+    align-items: center;
+    gap: 1rem;
+    margin-bottom: 20px;
+
+    &:hover {
+        background-color: darken($secondary , 10%);
+    }
+}

@@ -1,0 +1,146 @@
+.heroprojects {
+    background-color: $CTA;
+
+    .hero {
+        height: 25rem;
+        position: relative;
+    }
+
+    .hero-info {
+        @include flexbox(center, center, column);
+        color: $titlescolor;
+        position: relative;
+        z-index: 1000;
+
+        h1 {
+            font-size: clamp(1.8rem, 10vw, 2.5rem);
+            margin-top: 6rem;
+            text-align: center;
+            color: $titlescolor;
+
+            // @include media-up(md) {
+            //     font-size: 40px;
+            // }
+
+            @include media-up(lg) {}
+        }
+
+        p {
+            text-align: center;
+            font-size: 0.9rem;
+            margin-top: 2rem;
+            color: $titlescolor;
+            width: 70%;
+
+            @include media-up(md) {
+                font-size: 2rem;
+
+            }
+        }
+    }
+}
+
+
+
+.all-projects {
+    background-color: $background;
+        padding: min(5em, 8%);
+    .hellpres {
+        background-color: antiquewhite
+    }
+
+    .all-rife {
+        @include media-up(md) {
+            @include flexbox(start, start, row);
+            gap: 1em;
+        }
+
+
+        .right {
+            @include media-up(md) {
+                width: 70%;
+
+            }
+
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+            gap: 1em;
+
+           
+           
+
+            .all-projects-card {
+                .one-product {
+                    @include flexbox(center, center, column);
+                    // box-shadow: 1px 1px 1px 7px $secondary;
+                    padding: 20px;
+                    border-radius: 15px;
+
+
+                    h4 {
+                        text-align: start;
+                        font-size: 1rem;
+                        color: $textcolor;
+                        margin: 10px;
+                        font-weight: bold;
+                    }
+
+                    p {
+                        font-size: 15px;
+                        color: $secondary;
+                    }
+
+                    ul {
+                        @include flexbox(center, center, row);
+                        gap: 20px;
+                        margin: 15px 0px;
+                        font-size: 13px;
+                        color: $secondary;
+                        font-weight: bold;
+
+                    }
+
+                    a {
+                        @include flexbox();
+                        font-size: 19px;
+                        color: $textcolor;
+                        transition: 0.3s;
+                        border-top: 1px solid $gray-color;
+                        margin-top: 10px;
+
+                        &:hover {
+                            color: $text2color;
+
+                        }
+                    }
+
+                    .top-product {
+                        background-color: $maincolor;
+                        border-radius: 15px;
+
+                    }
+                }
+            }
+
+
+        }
+
+        .left {
+            @include media-up(md) {
+                width: 30%;
+            }
+
+           
+            .Option {
+                border: 1px solid $secondary;
+                border-radius: 15px;
+                margin-bottom: 1em;
+                padding: 2em;
+            }
+
+            .icon {
+                color: $CTA;
+            }
+        }
+    }
+}
